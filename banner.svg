@@ -18,7 +18,7 @@
   <circle cx="190" cy="160" r="82" fill="none" stroke="#62b4ff" stroke-width="22"/>
   <circle cx="190" cy="160" r="60" fill="#0b1226"/>
   <text x="190" y="184" font-family="monospace" font-size="64" font-weight="700" fill="#e8f3ff" text-anchor="middle">J</text>
-  <text x="360" y="150" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="url(#txt)">J2K &#183; Jcmp</text>
+  <text x="360" y="150" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="url(#txt)">Jex &#183; Jexcmp</text>
   <text x="364" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#9db9d8">A language that talks straight to the CPU. Built on a phone, in itself.</text>
   <text x="364" y="252" font-family="monospace" font-size="22" fill="#5f7ea3">source &#8594; own assembler &#8594; ELF &#183; no LLVM &#183; no GCC &#183; no ld</text>
 </svg>
